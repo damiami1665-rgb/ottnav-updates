@@ -1,8 +1,8 @@
 {
-  "versionCode": 638,
+  "versionCode": 646,
   "versionName": "6.0",
-  "changelog": "Tamaño de letra de nuevo en Apariencia; corrección de Información de la versión",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v638/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v638/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v638/OttNAV_v6.0.apk"
+  "changelog": "Movil: previsualizacion mas pequena y mas arriba, reloj mas pequeno; un toque cambia de canal manteniendo la previsualizacion y un segundo toque entra a pantalla completa",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v646/OttNAV_v6.0.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v646/OttNAV_v6.0.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v646/OttNAV_v6.0.apk"
 }
