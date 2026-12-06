@@ -1,8 +1,8 @@
 {
-  "versionCode": 634,
+  "versionCode": 637,
   "versionName": "6.0",
-  "changelog": "Ir al inicio con foco izquierdo, DIRECTO en rojo, previsualizacion estable (grupos/EPG), Sobre OttNAV con Actualizaciones sin codigo, error de reproduccion no abre grupos en movil, lista no vuelve al grupo anterior, URL de listas oculta",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v634/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v634/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v634/OttNAV_v6.0.apk"
+  "changelog": "Nuevo apartado Sobre OttNAV en Ajustes con las opciones de actualizar. Copia de seguridad y restauración ahora está en Ajustes generales. Para desactivar el bloqueo por código hay que volver a introducir el código.",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v637/OttNAV_v6.0.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v637/OttNAV_v6.0.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v637/OttNAV_v6.0.apk"
 }
