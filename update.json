@@ -1,8 +1,8 @@
 {
-  "versionCode": 637,
+  "versionCode": 638,
   "versionName": "6.0",
-  "changelog": "Nuevo apartado Sobre OttNAV en Ajustes con las opciones de actualizar. Copia de seguridad y restauración ahora está en Ajustes generales. Para desactivar el bloqueo por código hay que volver a introducir el código.",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v637/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v637/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v637/OttNAV_v6.0.apk"
+  "changelog": "Tamaño de letra de nuevo en Apariencia; corrección de Información de la versión",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v638/OttNAV_v6.0.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v638/OttNAV_v6.0.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v638/OttNAV_v6.0.apk"
 }
