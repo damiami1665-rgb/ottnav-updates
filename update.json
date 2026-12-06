@@ -1,8 +1,8 @@
 {
-  "versionCode": 620,
+  "versionCode": 626,
   "versionName": "6.0",
-  "changelog": "Bloqueo por secciones en Ajustes",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v620/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v620/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v620/OttNAV_v6.0.apk"
+  "changelog": "Actualizacion 6.0",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v626/OttNAV_v6.0.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v626/OttNAV_v6.0.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v626/OttNAV_v6.0.apk"
 }
