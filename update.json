@@ -1,8 +1,8 @@
 {
-  "versionCode": 618,
+  "versionCode": 619,
   "versionName": "6.0",
-  "changelog": "Prueba de autoactualizacion 6.0",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v618/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v618/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v618/OttNAV_v6.0.apk"
+  "changelog": "Actualizaciones accesibles sin codigo",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v619/OttNAV_v6.0.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v619/OttNAV_v6.0.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v619/OttNAV_v6.0.apk"
 }
