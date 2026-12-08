@@ -1,8 +1,8 @@
 {
-  "versionCode": 648,
-  "versionName": "6.0",
-  "changelog": "Alternativa de canal: se queda en la lista de la alternativa y el cambio de canal sigue desde ahi; el panel de error se cierra si el canal se recupera solo",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v648/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v648/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v648/OttNAV_v6.0.apk"
+  "versionCode": 649,
+  "versionName": "6.1",
+  "changelog": "OttNAV 6.1: movil/tablet en horizontal con la misma distribucion que la TV (previsualizacion y ficha fijas y mas grandes, ficha del directo con scroll completo, sin programacion del dia); arreglado el cambio de grupo en vertical que volvia al grupo anterior.",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v649/OttNAV_v6.1.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v649/OttNAV_v6.1.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v649/OttNAV_v6.1.apk"
 }
