@@ -1,8 +1,8 @@
 {
-  "versionCode": 647,
+  "versionCode": 648,
   "versionName": "6.0",
-  "changelog": "Guia: columna de canales proporcional, EPG mas ancha",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v647/OttNAV_v6.0.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v647/OttNAV_v6.0.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v647/OttNAV_v6.0.apk"
+  "changelog": "Alternativa de canal: se queda en la lista de la alternativa y el cambio de canal sigue desde ahi; el panel de error se cierra si el canal se recupera solo",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v648/OttNAV_v6.0.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v648/OttNAV_v6.0.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v648/OttNAV_v6.0.apk"
 }
