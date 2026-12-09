@@ -1,8 +1,8 @@
 {
-  "versionCode": 656,
-  "versionName": "6.1.1",
-  "changelog": "EPG en el móvil (vertical): el programa en directo queda centrado en la lista y ya no arriba del todo",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v656/OttNAV_v6.1.1.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v656/OttNAV_v6.1.1.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v656/OttNAV_v6.1.1.apk"
+  "versionCode": 658,
+  "versionName": "6.2",
+  "changelog": "Arranque y guía más rápidos: menos bloqueos al cambiar de canal y al moverse por la lista; el aviso de canal sin respuesta espera 8 s en vez de 7 s",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v658/OttNAV_v6.2.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v658/OttNAV_v6.2.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v658/OttNAV_v6.2.apk"
 }
