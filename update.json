@@ -1,8 +1,8 @@
 {
-  "versionCode": 655,
-  "versionName": "6.1",
-  "changelog": "Si un canal no arranca en 7 s se ofrece la alternativa; con conexión rechazada sale al instante; la búsqueda de alternativa es más rápida; indicador de carga animado (activable en Apariencia) y también en multivista; la etiqueta DIRECTO/DVR ya no parpadea",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v655/OttNAV_v6.1.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v655/OttNAV_v6.1.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v655/OttNAV_v6.1.apk"
+  "versionCode": 656,
+  "versionName": "6.1.1",
+  "changelog": "EPG en el móvil (vertical): el programa en directo queda centrado en la lista y ya no arriba del todo",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v656/OttNAV_v6.1.1.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v656/OttNAV_v6.1.1.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v656/OttNAV_v6.1.1.apk"
 }
