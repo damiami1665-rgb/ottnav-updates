@@ -1,8 +1,8 @@
 {
-  "versionCode": 653,
+  "versionCode": 654,
   "versionName": "6.1",
-  "changelog": "Si un canal no arranca, el error sale a los 10 segundos (antes tardaba casi 2 minutos) y ofrece la alternativa; Los canales sin logo lo toman del mismo canal en otro grupo de la lista (p. ej. Vodafone usa los de Movistar) y se guarda; Si un canal no tiene logo, el recuadro queda vacío en vez de mostrar el icono de la app",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v653/OttNAV_v6.1.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v653/OttNAV_v6.1.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v653/OttNAV_v6.1.apk"
+  "changelog": "Los logos de los canales que no tienen (p. ej. Telecinco o Energy en Vodafone) ya salen también en el móvil y desde el arranque; Si un canal no arranca, el error sale a los 10 segundos (antes tardaba casi 2 minutos) y ofrece la alternativa; Si un canal no tiene logo, el recuadro queda vacío en vez de mostrar el icono de la app",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v654/OttNAV_v6.1.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v654/OttNAV_v6.1.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v654/OttNAV_v6.1.apk"
 }
