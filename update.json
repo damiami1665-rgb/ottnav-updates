@@ -1,8 +1,8 @@
 {
-  "versionCode": 649,
+  "versionCode": 651,
   "versionName": "6.1",
-  "changelog": "OttNAV 6.1: movil/tablet en horizontal con la misma distribucion que la TV (previsualizacion y ficha fijas y mas grandes, ficha del directo con scroll completo, sin programacion del dia); arreglado el cambio de grupo en vertical que volvia al grupo anterior.",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v649/OttNAV_v6.1.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v649/OttNAV_v6.1.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v649/OttNAV_v6.1.apk"
+  "changelog": "La cabecera del EPG en vertical se reorganiza y ya no trunca el subtítulo; La estrella de favoritos tiene una zona táctil más grande; Si el reproductor se atasca (error 1003) reintenta solo antes de mostrar el error",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v651/OttNAV_v6.1.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v651/OttNAV_v6.1.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v651/OttNAV_v6.1.apk"
 }
