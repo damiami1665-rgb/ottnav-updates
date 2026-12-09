@@ -1,8 +1,8 @@
 {
-  "versionCode": 651,
+  "versionCode": 652,
   "versionName": "6.1",
-  "changelog": "La cabecera del EPG en vertical se reorganiza y ya no trunca el subtítulo; La estrella de favoritos tiene una zona táctil más grande; Si el reproductor se atasca (error 1003) reintenta solo antes de mostrar el error",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v651/OttNAV_v6.1.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v651/OttNAV_v6.1.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v651/OttNAV_v6.1.apk"
+  "changelog": "La alternativa de canal ahora también aparece en Vodafone (p. ej. M+ Liga Campeones encuentra M+ Liga de Campeones de Movistar)",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v652/OttNAV_v6.1.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v652/OttNAV_v6.1.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v652/OttNAV_v6.1.apk"
 }
