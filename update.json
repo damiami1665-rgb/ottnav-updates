@@ -1,8 +1,8 @@
 {
-  "versionCode": 658,
-  "versionName": "6.2",
-  "changelog": "Arranque y guía más rápidos: menos bloqueos al cambiar de canal y al moverse por la lista; el aviso de canal sin respuesta espera 8 s en vez de 7 s",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v658/OttNAV_v6.2.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v658/OttNAV_v6.2.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v658/OttNAV_v6.2.apk"
+  "versionCode": 675,
+  "versionName": "6.2.1",
+  "changelog": "Nuevo: 4 estilos de OSD a elegir en Ajustes > Apariencia > Estilo del OSD (Clásico, Pulido, Cinemático y Premium); OSD Premium más compacta: título en una línea, A continuación en 3 líneas y canales recientes plegados (se abren con ABAJO); Premium: DIRECTO en rojo solo en directo, IR A DIRECTO en gris al ir retrasado y Desde el inicio solo en directo; Fire TV: Restaurar copia funciona en instalación nueva y tarda ~48 s en vez de ~3 min; Menús: ARRIBA desde CERRAR va a la última opción; Apariencia reorganizada (Modo ultrarrápido en Reproductor, Controles táctiles en Otros Ajustes)",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v675/OttNAV_v6.2.1.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v675/OttNAV_v6.2.1.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v675/OttNAV_v6.2.1.apk"
 }
