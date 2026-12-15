@@ -1,8 +1,8 @@
 {
-  "versionCode": 698,
-  "versionName": "6.2.3",
-  "changelog": "Mejoras interfaz; Mejoras reproducción",
-  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v698/OttNAV_v6.2.3.apk",
-  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v698/OttNAV_v6.2.3.apk",
-  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v698/OttNAV_v6.2.3.apk"
+  "versionCode": 712,
+  "versionName": "6.2.4",
+  "changelog": "Mejoras previsualización",
+  "apkUrl": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v712/OttNAV_v6.2.4.apk",
+  "apkUrlArm64": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v712/OttNAV_v6.2.4.apk",
+  "apkUrlArmeabi": "https://github.com/damiami1665-rgb/ottnav-updates/releases/download/v712/OttNAV_v6.2.4.apk"
 }
